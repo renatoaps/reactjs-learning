@@ -2,8 +2,8 @@ import React from "react";
 
 class Clock extends React.Component {
   state: { date: Date; };
-  timerID: NodeJS.Timer;
-  constructor(props) {
+  timerID!: NodeJS.Timer;
+  constructor(props: {}) {
     super(props);
     this.state = { date: new Date() };
   }
