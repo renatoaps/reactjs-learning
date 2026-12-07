@@ -2,7 +2,7 @@ import React from 'react';
 
 class Toggle extends React.Component{
   state: { isToggleOn: boolean; };
-  constructor(props){
+  constructor(props: {}){
     super(props);
     this.state = {
       isToggleOn: true

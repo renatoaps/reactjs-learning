@@ -1,6 +1,6 @@
 import React from 'react';
 
-function Author(props) {
+function Author(props: { name: string; github: string }) {
   return (
     <div>
       <h3>Hello, i'm {props.name}. find me at</h3>
